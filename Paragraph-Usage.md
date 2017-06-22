@@ -46,6 +46,7 @@
 Example;
 
 ```ruby
+require 'Html2Docx'
 options = {}
 options[:output] = '/home/muhammet/Output.docx'
 options[:html] = <<-HTML
