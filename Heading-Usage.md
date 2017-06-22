@@ -32,7 +32,7 @@
 <h1 style="text-align: center; line-height: 2; background-color: #0000ff">Text</h1>
 ```
 
-## Supporting Inline Paragraph Tags
+## Supporting Inline Heading Tags
 * Strong;
 ```html
 <h1>Html<strong>2</strong>Docx</h1>
