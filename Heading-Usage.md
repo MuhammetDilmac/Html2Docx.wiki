@@ -77,3 +77,5 @@ HTML
 Html2Docx.render(options)
 ```
 
+Output;
+![Heading Output](https://pbs.twimg.com/media/DC7wK_AXcAIzA-2.jpg:large)
