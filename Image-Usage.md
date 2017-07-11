@@ -19,4 +19,4 @@ Html2Docx.render(options)
 ```
 
 Output;
-![Twitter Image](https://pbs.twimg.com/media/DEdcBtSWsAEHMuL.jpg)
+![Twitter Image](https://pbs.twimg.com/media/DEddlPnW0AA1BDT.jpg)
